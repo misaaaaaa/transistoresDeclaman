@@ -60,6 +60,17 @@ partes que no están en el [inventario de JLCPCB](https://github.com/misaaaaaa/p
 | Header 1×2, 2,54 mm | J4 | 1 | 15 |
 | Jumper 2,54 mm | J1, J4 | 2 | 30 |
 
+### hardware
+
+un perno por cada agujero M3 de la placa, con 3 golillas y 3 tuercas por perno.
+
+| Parte | Va con | Por placa | Mínimo (15) |
+|---|---|---|---|
+| Conector DC 2,1 mm macho, para cable | J2 o J3 | 1 | 15 |
+| Perno M3 × 30 mm | H5–H8 | 4 | 60 |
+| Golilla M3 | perno M3 | 12 | 180 |
+| Tuerca M3 | perno M3 | 12 | 180 |
+
 ## Esquemático rev-a
 
 ![sch](./transistoresDeclaman-rev-a/sch.png)
